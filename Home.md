@@ -1,1 +1,1 @@
-Welcome to the 2018_1_shark_team wiki!
+[Правила кодстайла](https://github.com/frontend-park-mail-ru/2018_1_shark_team/wiki/Правила-кодстайла)
